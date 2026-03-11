@@ -1,0 +1,17 @@
+rows=int(input("Enter the number of rows: "))
+columns=int(input("Enter the number of columns: "))
+matrix=[]
+for i in range(rows):
+    temp=[]
+    
+    for g in range(columns):
+        x=int(input("Enter your element/item: "))
+        temp.append(x)
+    matrix.append(temp)
+
+print("\n")
+#print items in matrix form
+for i in range(rows):
+    for g in range(columns):
+        print(matrix[i][g], end=" ")
+    print("\n")
